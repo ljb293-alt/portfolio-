@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I am studying Mechanical Engineering at Cornell Universtiy. I like designing and creating using CAD and 3D printing and working on sustainability engineering projects. I am looking for an internship to advance my learning, gain engineering experience, and apply my skills.
