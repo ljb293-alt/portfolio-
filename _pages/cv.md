@@ -30,7 +30,7 @@ permalink: /cv/
 ---
 
 ## Projects
-- ## **Project title**:  
+- **Project title**:  
   ## *One line about what it was*  
   ## - What you did  
   ## - What came of it  
