@@ -11,7 +11,7 @@ permalink: /cv/
 ---
 
 ## Objective
-## One or two sentences: what you are studying, and what you are looking for next.
+Studying mechanical engineering, interested in aerospace, robotics, and sustainability
 
 ---
 
@@ -29,29 +29,42 @@ permalink: /cv/
 
 ---
 
-## Projects
+{% comment %}
+
+## Projects 
 - **Project title**:  
   ## *One line about what it was*  
   ## - What you did  
   ## - What came of it  
+  
+{% endcomment %}
 
 ---
 
 ## Work Experience
-- ## **Company name, Intern**  
-  ## Month, Year to Month, Year  
-  ## - What you worked on  
-  ## - What came of it  
+- ## **Old Navy, Retail Sales Associate**  
+  ## June 2025 – Aug. 2025  
+  ## - Assisted customers on the sales floor, managed fitting rooms, restocked and arranged merchandise
+  ## - built communication and customer service skills, strengthening organization and attention to detail, developed teamwork and time management skills
+  
 
 ---
+
+{% comment %}
 
 ## Achievements & Certifications
 - ## Certification, issuing organization, year  
 
+{% endcomment %}
+
 ---
+
+{% comment %}
 
 ## Extracurricular Activities
 - ## Member of a club or project team  
+
+{% endcomment %}
 
 ---
 
