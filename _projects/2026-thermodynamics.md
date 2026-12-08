@@ -21,6 +21,7 @@ results**
 Part A:
 ![cycle]({{ "/assets/images/parta_therm.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 ![cycle]({{ "/assets/images/4a_therm.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+
 Part B:
 ![cycle]({{ "/assets/images/partb_therm.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 ![cycle]({{ "/assets/images/4b1_therm.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
