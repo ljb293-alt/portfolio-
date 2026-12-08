@@ -1,19 +1,34 @@
 ---
 layout: project
 title: MAE 2210 Thermodynamics
-description: Designing a automobile air-conditioning system using refrigerent R-1234yf i
+description: Designing a automobile air-conditioning system using refrigerent R-1234yf 
 technologies: Vapor-compression refrigeration cycle, R-1234yf tables
 
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/spaceship-design.jpg
-imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
+image: assets/images/thermocover.jpg
+imagealt: Image of Refrigerant Vapor-Compression Cycle 
 ---
+**1. System description and assumptions**
+![cycle]({{ "/assets/images/cycle_sum.png" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+**2. Fixed design requirements**
+![cycle]({{ "assets/images/step2dir.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+**3. R-134a baseline: supplied operating conditions and
+results**
+![cycle]({{ "/assets/images/134statepropjpg.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/baselineprop.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+**4.Student assignment: redesign using R-1234yf**
+![cycle]({{ "/assets/images/parta_therm.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/4a_therm.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/partb_therm.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/4b_therm.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/partc1_therm.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/partc2_therm.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/4c_therm.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/partd_therm.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/4d1_therm.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/4d2_therm.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+8.
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
 
-In 2021, NASA asked me to design a spaceship...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
-
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
-
+**A brief engineering discussion of the changes required to convert the system:**
 
