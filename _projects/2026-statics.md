@@ -30,12 +30,19 @@ kN total vertical load
 -Symmetrical about the centerline of the bridge
 
 **Requirements and Choices:**
+
 ![cycle]({{ "/assets/images/2020-1.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 
 **Chosen Material and Truss Sketch:**
+
+Below, the material chosen (structural steel) and its property table is shown, along with an initial sketch of the truss and a free body diagram.
+
 ![cycle]({{ "/assets/images/2020-2.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 
 **Force Calculations:**
+
+Below are the calculations to find the point loads on the bottom joints using the distributed load, the reactions at A and D, and the member forces using the method of joints.
+
 ![cycle]({{ "/assets/images/2020-3.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 ![cycle]({{ "/assets/images/2020-4.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 ![cycle]({{ "/assets/images/2020-5.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
@@ -43,14 +50,24 @@ kN total vertical load
 ![cycle]({{ "/assets/images/2020-7.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 
 **Choosing Cross Section and Comparing Factor of Safety:**
+
+Below, a cross section shape and size are chosen after taking into account the minimum area and moment of inertia. After this, the yield factor of safety and buckling factor of safety are calculated at different members to compare to the minimum factor of safety of 2.0 and all found to be above that threshold.
+
 ![cycle]({{ "/assets/images/2020-8.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 ![cycle]({{ "/assets/images/2020-9.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 
 **Comparing Vertical Deflection:**
+
+Below, the vertical deflection is calculated using the virtual work method and found to be far below the maximum vertical deflection value (25 mm).
+
 ![cycle]({{ "/assets/images/2020-10.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 
 **Self Weight:**
+
 (Redoing the calculations but considering self weight)
+
+Below, the total structure mass and the structure self weight are found. After this, they are used in repeated calculations to compare the factor of safety and deflection to the given thresholds and determine that the bridge is viable. 
+
 ![cycle]({{ "/assets/images/2020-11.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 ![cycle]({{ "/assets/images/2020-12.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 
