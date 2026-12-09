@@ -15,19 +15,19 @@ material used in its construction.
 **Loading conditions:**
 
 -The bridge must support a uniformly distributed pedestrian load equivalent to a 30
-kN total vertical load.
+kN total vertical load
 
--The loading must be transferred symmetrically to the two longitudinal trusses.
+-The loading must be transferred symmetrically to the two longitudinal trusses
 
--The self-weight of the truss members must be included in the final design verification.
+-The self-weight of the truss members must be included in the final design verification
 
 **Design must be:**
 
--Rigid.
+-Rigid
 
--Constructed from straight members connected by idealized pin joints.
+-Constructed from straight members connected by idealized pin joints
 
--Symmetrical about the centerline of the bridge.
+-Symmetrical about the centerline of the bridge
 
 **Requirements and Choices:**
 ![cycle]({{ "/assets/images/2020-1.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
@@ -42,30 +42,34 @@ kN total vertical load.
 ![cycle]({{ "/assets/images/2020-6.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 ![cycle]({{ "/assets/images/2020-7.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 
-**Choosing Cross Section:**
+**Choosing Cross Section and Comparing Factor of Safety:**
 ![cycle]({{ "/assets/images/2020-8.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 ![cycle]({{ "/assets/images/2020-9.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 
-**Vertical Deflection:**
+**Comparing Vertical Deflection:**
 ![cycle]({{ "/assets/images/2020-10.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 
 **Self Weight:**
-(Redoing the calculations but this time considering self weight)
+(Redoing the calculations but considering self weight)
 ![cycle]({{ "/assets/images/2020-11.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 ![cycle]({{ "/assets/images/2020-12.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 
 **Truss Design Summary:**
 
+Type: 3 panel Warren truss
+
 Material: Structural steel
 
 Cross-sectional shape: Hollow square tube (Square Hollow Structural Section / HSS)
 
-Dimensions: Outer width b = 50 mm, wall thickness t = 3.0 mm
+Dimensions: Outer width b = 50 mm, wall thickness t = 3.0 mm for each member
 
 Area: 564 mm<sup>2</sup>
 
 
 
+
 **Conclusion:**
+
 This truss design fulfills all given requirements
 ![cycle]({{ "/assets/images/2020-13.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
