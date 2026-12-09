@@ -50,8 +50,22 @@ kN total vertical load.
 ![cycle]({{ "/assets/images/2020-10.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 
 **Self Weight:**
+(Redoing the calculations but this time considering self weight)
 ![cycle]({{ "/assets/images/2020-11.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 ![cycle]({{ "/assets/images/2020-12.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 
+**Truss Design Summary:**
+
+Material: Structural steel
+
+Cross-sectional shape: Hollow square tube (Square Hollow Structural Section / HSS)
+
+Dimensions: Outer width b = 50 mm, wall thickness t = 3.0 mm
+
+Area: 564 mm<sup>2</sup>
+
+
+
 **Conclusion:**
-This truss design fulfills the given requirements
+This truss design fulfills all given requirements
+![cycle]({{ "/assets/images/2020-13.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
