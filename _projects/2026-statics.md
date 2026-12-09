@@ -1,36 +1,57 @@
 ---
 layout: project
-title: Analysis of Functions
-description: Class project with Graphs
-technologies:
-  - MATLAB
-  - Python
+title: ENGRD 2020 Statics and Mechanics of Solids
+description: Designing a pedestrian truss bridge 
+technologies: Structural steel, Square HSS
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/function-graph.png
+image: /assets/images/2020cover.jpg
 imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+The Ithaca community is planning to construct a lightweight pedestrian bridge across a
+narrow gorge. The bridge must support pedestrians safely while minimizing the amount of
+material used in its construction.
 
-As part of a class project...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+**Loading conditions:**
 
+-The bridge must support a uniformly distributed pedestrian load equivalent to a 30
+kN total vertical load.
 
-Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+-The loading must be transferred symmetrically to the two longitudinal trusses.
 
+-The self-weight of the truss members must be included in the final design verification.
 
-This is how I solved the problem:
+**Design must be:**
 
-```python
-import numpy as np
-import matplotlib.pyplot as plt
+-Rigid.
 
-x = np.linspace(0, 10, 500)
-plt.plot(x, np.sin(x), label="sin(x)")
-plt.plot(x, np.cos(x), label="cos(x)")
-plt.legend()
-```
+-Constructed from straight members connected by idealized pin joints.
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+-Symmetrical about the centerline of the bridge.
 
+**Requirements and Choices:**
+![cycle]({{ "/assets/images/2020-1.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
 
+**Chosen Material and Truss Sketch:**
+![cycle]({{ "/assets/images/2020-2.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+
+**Force Calculations:**
+![cycle]({{ "/assets/images/2020-3.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/2020-4.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/2020-5.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/2020-6.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/2020-7.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+
+**Choosing Cross Section:**
+![cycle]({{ "/assets/images/2020-8.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/2020-9.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+
+**Vertical Deflection:**
+![cycle]({{ "/assets/images/2020-10.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+
+**Self Weight:**
+![cycle]({{ "/assets/images/2020-11.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+![cycle]({{ "/assets/images/2020-12.jpg" | relative_url }}){: style="width: 100%; height: auto; display: block;"}
+
+**Conclusion:**
+This truss design fulfills the given requirements
